@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 foamyguy for Adafruit Industries
+# SPDX-FileCopyrightText: 2026 Tim Cocks for Adafruit Industries
 #
 # SPDX-License-Identifier: MIT
 """Differential tests: adafruit_calendar against CPython's calendar module."""

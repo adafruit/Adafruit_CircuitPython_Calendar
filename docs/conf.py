@@ -52,8 +52,8 @@ current_year = str(datetime.datetime.now().year)
 year_duration = (
     current_year if current_year == creation_year else creation_year + " - " + current_year
 )
-copyright = year_duration + " foamyguy"
-author = "foamyguy"
+copyright = year_duration + " Tim Cocks"
+author = "Tim Cocks"
 
 # The version info for the project you're documenting, acts as replacement for
 # |version| and |release|, also used in various other places throughout the

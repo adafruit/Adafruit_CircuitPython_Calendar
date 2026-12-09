@@ -1,6 +1,6 @@
-# SPDX-FileCopyrightText: Copyright (c) 2026 foamyguy for Adafruit Industries
+# SPDX-FileCopyrightText: Copyright (c) 2026 Tim Cocks for Adafruit Industries
 #
-# SPDX-License-Identifier: Unlicense
+# SPDX-License-Identifier: MIT
 """Serve month and year calendars as web pages with ``adafruit_httpserver``.
 
 Needs a board with native Wi-Fi (``wifi`` module) set up through ``CIRCUITPY_WIFI_SSID`` and

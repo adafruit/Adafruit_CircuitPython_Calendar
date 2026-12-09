@@ -3,7 +3,7 @@
 # SPDX-FileCopyrightText: 1995-2001 Corporation for National Research Initiatives.
 #                         All rights reserved.
 # SPDX-FileCopyrightText: 1991-1995 Stichting Mathematisch Centrum. All rights reserved.
-# SPDX-FileCopyrightText: Copyright (c) 2026 foamyguy for Adafruit Industries
+# SPDX-FileCopyrightText: Copyright (c) 2026 Tim Cocks for Adafruit Industries
 #
 # SPDX-License-Identifier: Python-2.0
 """
@@ -14,7 +14,8 @@ Calendar printing functions: a port of the CPython ``calendar`` module (no local
 Text calendars, HTML calendars and the integer date math behind them.
 
 
-* Author(s): foamyguy (port); the Python Software Foundation (CPython ``Lib/calendar.py``)
+* Author(s): Tim Cocks (CircuitPython port);
+             the Python Software Foundation (CPython ``Lib/calendar.py``)
 
 By default, these calendars have Monday as the first day of the week, and
 Sunday as the last (the European convention). Use :func:`setfirstweekday` to
